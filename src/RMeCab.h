@@ -24,8 +24,14 @@
 
 #include "mecab.h"
 // #include "../inst/include/mecab.h"
+#undef length
 #include <R.h>
 #include <Rdefines.h>
+
+#ifndef length
+#define length(x) Rf_length(x)
+#endif
+
 #include <Rinternals.h>
 #include <R_ext/Riconv.h>
 #undef length 
